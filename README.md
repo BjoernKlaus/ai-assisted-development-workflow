@@ -11,6 +11,8 @@ The objective is not to showcase AI-generated code, but to investigate how AI ca
 
 The project focuses on practical experiences, tooling evaluations, architectural decisions and lessons learned from real-world experimentation.
 
+![Architecture Draft](./diagrams/Mermaid-preview.png)
+
 ---
 
 ## Problem Statement
